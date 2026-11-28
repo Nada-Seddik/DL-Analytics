@@ -1,0 +1,19 @@
+# Web server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Login (server.py)
+bcrypt
+PyJWT
+
+# Data processing (importer.py, preprocessing.py)
+pandas
+numpy
+openpyxl
+python-calamine
+hijridate
+
+# MySQL (pymysql + cryptography for MySQL 8 logins)
+pymysql
+cryptography
